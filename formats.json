@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "updated": "2026-12-06",
+  "note": "Catalogue de formats de hooks lu par OrageStudio au démarrage. Mis à jour chaque semaine par la veille.",
+  "hooks": [
+    {
+      "id": "cam-taxi",
+      "name": "Caméra de taxi → ton son",
+      "cat": "viral",
+      "fam": "viral",
+      "kind": "cam",
+      "phrases": ["TAXI · CAM 2|Le chauffeur a monté le son 💀", "TAXI · CAM 1|Il m’a demandé c’est qui l’artiste 😭", "VTC · CAM|3 h du mat, il a mis ce son 💀"],
+      "d": 2.6,
+      "audio": "start",
+      "snap": 0.72,
+      "fx": [["grain", 0.6], ["vignette", 0.5]],
+      "sfx": [["impact", 0.72]],
+      "film": "Un plan pris depuis l’arrière d’une voiture (ou n’importe quel plan de route) : l’app lui donne le look caméra de taxi, puis ton refrain coupe tout."
+    }
+  ],
+  "phrases": {
+    "appat": ["Le chauffeur de taxi a monté mon son 💀"]
+  }
+}
