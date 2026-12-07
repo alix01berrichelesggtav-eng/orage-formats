@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "updated": "2026-12-07",
   "note": "Catalogue de formats de hooks lu par OrageStudio au démarrage. Mis à jour chaque semaine par la veille.",
   "hooks": [
@@ -189,11 +189,133 @@
       "color": "#FF8A3D",
       "audio": "start",
       "pool": "punchline"
+    },
+    {
+      "id": "cam-sonnette",
+      "name": "Caméra de sonnette → ton son",
+      "cat": "viral",
+      "fam": "viral",
+      "kind": "cam",
+      "look": "p-cctv",
+      "d": 2.6,
+      "color": "#FFFFFF",
+      "audio": "start",
+      "snap": 0.72,
+      "fx": [
+        [
+          "sfx-fisheye",
+          0.8
+        ],
+        [
+          "grain",
+          0.6
+        ],
+        [
+          "vignette",
+          0.5
+        ]
+      ],
+      "sfx": [
+        [
+          "impact",
+          0.72
+        ]
+      ],
+      "phrases": [
+        "SONNETTE · 02:47|Il a sonné juste pour me faire écouter ça 💀",
+        "PORTE · CAM|Mon voisin a pas aimé le refrain 😭",
+        "SONNETTE · 03:12|Livraison : un son pas fini 💀"
+      ],
+      "film": "Un plan fixe d’une porte, d’un palier ou d’une entrée tiré de tes clips : l’app lui donne le look caméra de sonnette (grand angle), puis ton refrain coupe tout."
+    },
+    {
+      "id": "memo-vers-fini",
+      "name": "Le mémo vocal → la version finie",
+      "cat": "viral",
+      "fam": "process",
+      "kind": "memo",
+      "d": 2.8,
+      "color": "#FFFFFF",
+      "audio": "start",
+      "snap": 0.7,
+      "sfx": [
+        [
+          "impact",
+          0.7
+        ]
+      ],
+      "phrases": [
+        "Mémo vocal · 2 h 14|l’idée du refrain",
+        "Nouvel enregistrement 37|fredonné dans le bus",
+        "Mémo · chambre|avant que ça devienne ça 👀"
+      ],
+      "film": "Rien à tourner : l’app affiche un faux écran de mémo vocal sur un plan calme de tes clips, puis coupe net sur la version finie au refrain."
+    },
+    {
+      "id": "commente-mot",
+      "name": "Commente « NUIT » et je t’envoie le son",
+      "cat": "viral",
+      "fam": "question",
+      "kind": "comment",
+      "d": 2.6,
+      "color": "#FFFFFF",
+      "sfx": [
+        [
+          "pop",
+          0.15
+        ]
+      ],
+      "phrases": [
+        "Commente « NUIT » et je t’envoie le son en entier avant tout le monde",
+        "Écris « SOMBRE » et je t’envoie la version pas sortie 🥺",
+        "Commente « LYON » et je t’envoie le couplet complet 🔥"
+      ],
+      "film": "Rien à filmer : n’importe quel extrait de clip ou de concert. Promesse à tenir pour de vrai : répondre en message à ceux qui commentent le mot."
+    },
+    {
+      "id": "enregistre-pour",
+      "name": "Enregistre-le pour ta prochaine nuit",
+      "cat": "viral",
+      "fam": "emotion",
+      "kind": "band",
+      "d": 2.6,
+      "color": "#FFFFFF",
+      "phrases": [
+        "Enregistre-le pour ta prochaine nuit blanche 🥺",
+        "Garde-le pour le jour où ça va pas",
+        "Mets-le de côté pour ton prochain trajet seul la nuit",
+        "Enregistre-le, tu me remercieras à 3 h du mat 💀"
+      ],
+      "film": "Un plan de nuit (route, fenêtre, ville) tiré de tes clips, avec ton passage le plus triste : le texte pousse à enregistrer, et les enregistrements font pousser la vidéo."
+    },
+    {
+      "id": "scene-parole",
+      "name": "Ce que j’ai dit sur scène avant ce son",
+      "cat": "viral",
+      "fam": "scene",
+      "kind": "caption",
+      "d": 3,
+      "color": "#FFFFFF",
+      "audio": "start",
+      "snap": 0.75,
+      "sfx": [
+        [
+          "impact",
+          0.75
+        ]
+      ],
+      "phrases": [
+        "Ce que j’ai dit au public avant ce son…",
+        "Avant de lancer celui-là sur scène, j’ai prévenu 😭",
+        "J’ai demandé au public de se taire pour celui-là"
+      ],
+      "film": "Un passage de concert où tu parles au public (une voix humaine dans les 3 premières secondes garde les gens), puis l’app coupe net sur le refrain."
     }
   ],
   "phrases": {
     "appat": [
-      "Le chauffeur de taxi a monté mon son 💀"
+      "Le chauffeur de taxi a monté mon son 💀",
+      "Quelqu’un a sonné chez moi juste pour ce son 💀"
     ]
   }
 }
