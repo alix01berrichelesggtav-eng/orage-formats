@@ -1,6 +1,6 @@
 {
-  "version": 3,
-  "updated": "2026-12-07",
+  "version": 4,
+  "updated": "2026-12-14",
   "note": "Catalogue de formats de hooks lu par OrageStudio au démarrage. Mis à jour chaque semaine par la veille.",
   "hooks": [
     {
@@ -310,6 +310,113 @@
         "J’ai demandé au public de se taire pour celui-là"
       ],
       "film": "Un passage de concert où tu parles au public (une voix humaine dans les 3 premières secondes garde les gens), puis l’app coupe net sur le refrain."
+    },
+    {
+      "id": "recap-2026",
+      "name": "Mon 2026 en un seul son",
+      "cat": "viral",
+      "fam": "montage",
+      "kind": "big",
+      "d": 2.4,
+      "color": "#FFFFFF",
+      "audio": "start",
+      "snap": 0.7,
+      "mont": "eclair",
+      "sfx": [
+        [
+          "whoosh",
+          0.1
+        ],
+        [
+          "impact",
+          0.7
+        ]
+      ],
+      "phrases": [
+        "Mon 2026 en 15 secondes",
+        "2026 : tout ce que j’ai pas posté 🥺",
+        "Une année entière dans un seul refrain",
+        "2026, l’année où j’ai rien lâché 🔥"
+      ],
+      "film": "Rien à tourner : l’app enchaîne en éclair tes photos, extraits de clips et de concerts de l’année, et coupe net sur le refrain."
+    },
+    {
+      "id": "devine-suite",
+      "name": "Devine la suite (2 s puis coupé)",
+      "cat": "viral",
+      "fam": "question",
+      "kind": "pausegame",
+      "d": 2.8,
+      "color": "#FFFFFF",
+      "sfx": [
+        [
+          "tapestop",
+          0.55
+        ]
+      ],
+      "phrases": [
+        "Tu connais la suite ? | Écris-la en commentaire",
+        "Personne trouve la phrase d’après 💀 | Essaie",
+        "Finis la phrase | Réponse à la fin de la vidéo",
+        "Si tu trouves la suite | t’es un vrai 🔥"
+      ],
+      "film": "Un extrait de clip ou de concert : 2–3 s de couplet, l’image se fige, puis la réponse arrive à la fin (ça fait revoir et commenter)."
+    },
+    {
+      "id": "2016-vs-2026",
+      "name": "Moi en 2016 / moi en 2026",
+      "cat": "viral",
+      "fam": "underdog",
+      "kind": "swap",
+      "d": 3,
+      "color": "#FFFFFF",
+      "audio": "start",
+      "snap": 0.65,
+      "sfx": [
+        [
+          "rewind",
+          0.05
+        ],
+        [
+          "impact",
+          0.65
+        ]
+      ],
+      "fx": [
+        [
+          "grain",
+          0.5
+        ]
+      ],
+      "phrases": [
+        "Moi en 2016 | moi en 2026",
+        "Ce que je rêvais en 2016 | ce que j’ai fait en 2026",
+        "Le petit qui écrivait dans sa chambre | maintenant",
+        "2016 : personne y croyait | 2026 : toujours là 💀"
+      ],
+      "film": "Une vieille photo ou vidéo de toi (vraie, de l’époque) puis un plan de concert ou de clip récent, coupe sèche sur le refrain."
+    },
+    {
+      "id": "dernier-son-annee",
+      "name": "Dernier son de l’année, je le lâche ici",
+      "cat": "viral",
+      "fam": "pop",
+      "kind": "stamp",
+      "d": 2.6,
+      "color": "#FFFFFF",
+      "sfx": [
+        [
+          "impact",
+          0.2
+        ]
+      ],
+      "phrases": [
+        "Dernier son de 2026, je le lâche ici",
+        "Je voulais pas finir l’année sans vous faire écouter ça 🥺",
+        "Avant 2027, écoute celui-là",
+        "Le son que je garde pour fermer l’année 🔥"
+      ],
+      "film": "Rien à filmer : ton passage le plus fort sur un plan de nuit ou de concert ; à poster entre Noël et le 31."
     }
   ],
   "phrases": {
